@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CE Courses</title>
+
+<style>
+body { font-family: Arial; background:#f0f2f5; margin:0; }
+.container { max-width:800px; margin:auto; padding:20px; }
+.course {
+  background:white;
+  padding:18px;
+  margin:12px 0;
+  border-radius:8px;
+  box-shadow:0 0 8px rgba(0,0,0,.1);
+}
+a { text-decoration:none; color:#004080; font-weight:bold; font-size:18px; }
+</style>
+</head>
+
+<body>
+<div class="container">
+<h1>CE Major Courses</h1>
+
+<a href="CE201.html"><div class="course">CE 201 – Principles of Chemical Engineering</div></a>
+<a href="CE202.html"><div class="course">CE 202 – Materials Science</div></a>
+<a href="CE203.html"><div class="course">CE 203 – Intro to ChE Computing</div></a>
+<a href="CE205.html"><div class="course">CE 205 – Fluid Mechanics</div></a>
+<a href="CE206.html"><div class="course">CE 206 – Organic Chemistry</div></a>
+<a href="CE301.html"><div class="course">CE 301 – Thermodynamics</div></a>
+<a href="CE302.html"><div class="course">CE 302 – Heat Transfer</div></a>
+<a href="CE303.html"><div class="course">CE 303 – Mass Transfer</div></a>
+<a href="CE304.html"><div class="course">CE 304 – Separation Processes</div></a>
+<a href="CE305.html"><div class="course">CE 305 – Kinetics & Reactors</div></a>
+<a href="CE307.html"><div class="course">CE 307 – Physical Chemistry</div></a>
+<a href="CE401.html"><div class="course">CE 401 – Process Control</div></a>
+<a href="CE402.html"><div class="course">CE 402 – Plant Design</div></a>
+<a href="CE404.html"><div class="course">CE 404 – Polymer Technology</div></a>
+<a href="CE405.html"><div class="course">CE 405 – Desalination</div></a>
+<a href="CE407.html"><div class="course">CE 407 – Pollution Control</div></a>
+
+</div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CE 201 Lessons</title>
+
+<style>
+body { font-family:Arial; background:#f0f2f5; margin:0; }
+.container { max-width:800px; margin:auto; padding:20px; }
+.lesson {
+  background:white;
+  padding:15px;
+  margin:10px 0;
+  border-radius:8px;
+  box-shadow:0 0 6px rgba(0,0,0,.1);
+  cursor:pointer;
+}
+.video { display:none; margin-top:10px; }
+iframe { width:100%; height:315px; }
+a { color:#004080; font-weight:bold; text-decoration:none; }
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1>CE 201 – Principles of Chemical Engineering</h1>
+
+<div class="lesson" onclick="toggle(this)">Lesson 1
+<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div>
+</div>
+
+<div class="lesson" onclick="toggle(this)">Lesson 2
+<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div>
+</div>
+
+<div class="lesson" onclick="toggle(this)">Lesson 3
+<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div>
+</div>
+
+<div class="lesson" onclick="toggle(this)">Lesson 4
+<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div>
+</div>
+
+<div class="lesson" onclick="toggle(this)">Lesson 5
+<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div>
+</div>
+
+<br>
+<a href="index.html">← Back to Courses</a>
+
+</div>
+
+<script>
+function toggle(e){
+  let v = e.querySelector(".video");
+  v.style.display = v.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CE 202 Lessons</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  margin: 0;
+}
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+h1 {
+  text-align: center;
+  color: #004080;
+}
+.lesson {
+  background: white;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+.video {
+  display: none;
+  margin-top: 10px;
+}
+iframe {
+  width: 100%;
+  height: 315px;
+}
+.back {
+  display: inline-block;
+  margin-top: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  color: #004080;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1>CE 202 – Materials Science</h1>
+
+<div class="lesson" onclick="toggle(this)">
+Lesson 1: Atomic Structure & Bonding
+<div class="video">
+<iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe>
+</div>
+</div>
+
+<div class="lesson" onclick="toggle(this)">
+Lesson 2: Crystal Structures
+<div class="video">
+<iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe>
+</div>
+</div>
+
+<div class="lesson" onclick="toggle(this)">
+Lesson 3: Mechanical Properties of Materials
+<div class="video">
+<iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe>
+</div>
+</div>
+
+<div class="lesson" onclick="toggle(this)">
+Lesson 4: Phase Diagrams
+<div class="video">
+<iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe>
+</div>
+</div>
+
+<div class="lesson" onclick="toggle(this)">
+Lesson 5: Polymers, Ceramics & Composites
+<div class="video">
+<iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe>
+</div>
+</div>
+
+<a class="back" href="index.html">← Back to Courses</a>
+
+</div>
+
+<script>
+function toggle(e){
+  let v = e.querySelector(".video");
+  v.style.display = v.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CE 203 Lessons</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  margin: 0;
+}
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+h1 {
+  text-align: center;
+  color: #004080;
+}
+.lesson {
+  background: white;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+.video {
+  display: none;
+  margin-top: 10px;
+}
+iframe {
+  width: 100%;
+  height: 315px;
+}
+.back {
+  display: inline-block;
+  margin-top: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  color: #004080;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1>CE 203 – Introduction to Chemical Engineering Computing</h1>
+
+<div class="lesson" onclick="toggle(this)">
+Lesson 1: Engineering Problem Solving
+<div class="video">
+<iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe>
+</div>
+</div>
+
+<div class="lesson" onclick="toggle(this)">
+Lesson 2: Introduction to MATLAB / Programming Basics
+<div class="video">
+<iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe>
+</div>
+</div>
+
+<div class="lesson" onclick="toggle(this)">
+Lesson 3: Numerical Methods & Iterations
+<div class="video">
+<iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe>
+</div>
+</div>
+
+<div class="lesson" onclick="toggle(this)">
+Lesson 4: Data Analysis & Plotting
+<div class="video">
+<iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe>
+</div>
+</div>
+
+<div class="lesson" onclick="toggle(this)">
+Lesson 5: Solving ChE Problems Using Code
+<div class="video">
+<iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe>
+</div>
+</div>
+
+<a class="back" href="index.html">← Back to Courses</a>
+
+</div>
+
+<script>
+function toggle(e){
+  let v = e.querySelector(".video");
+  v.style.display = v.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CE 205 Lessons</title>
+<style>
+body{font-family:Arial;background:#f0f2f5;margin:0}
+.container{max-width:800px;margin:auto;padding:20px}
+.lesson{background:#fff;padding:15px;margin:10px 0;border-radius:8px;cursor:pointer}
+.video{display:none;margin-top:10px}
+iframe{width:100%;height:315px}
+a{font-weight:bold;color:#004080;text-decoration:none}
+</style></head>
+<body><div class="container">
+<h1>CE 205 – Fluid Mechanics</h1>
+
+<div class="lesson" onclick="t(this)">Lesson 1: Fluid Properties<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 2: Fluid Statics<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 3: Bernoulli Equation<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 4: Pipe Flow<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 5: Dimensional Analysis<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+
+<a href="index.html">← Back</a>
+</div>
+<script>function t(e){let v=e.querySelector(".video");v.style.display=v.style.display=="block"?"none":"block"}</script>
+</body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CE 206 Lessons</title>
+<style>body{font-family:Arial;background:#f0f2f5;margin:0}.container{max-width:800px;margin:auto;padding:20px}
+.lesson{background:#fff;padding:15px;margin:10px 0;border-radius:8px;cursor:pointer}
+.video{display:none;margin-top:10px}iframe{width:100%;height:315px}</style></head>
+<body><div class="container">
+<h1>CE 206 – Organic Chemistry</h1>
+
+<div class="lesson" onclick="t(this)">Lesson 1: Structure & Bonding<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 2: Hydrocarbons<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 3: Functional Groups<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 4: Reaction Mechanisms<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 5: Polymers Intro<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+
+<a href="index.html">← Back</a></div>
+<script>function t(e){let v=e.querySelector(".video");v.style.display=v.style.display=="block"?"none":"block"}</script>
+</body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CE 301 Lessons</title>
+<style>body{font-family:Arial;background:#f0f2f5;margin:0}.container{max-width:800px;margin:auto;padding:20px}
+.lesson{background:#fff;padding:15px;margin:10px 0;border-radius:8px;cursor:pointer}
+.video{display:none;margin-top:10px}iframe{width:100%;height:315px}</style></head>
+<body><div class="container">
+<h1>CE 301 – Chemical Engineering Thermodynamics</h1>
+
+<div class="lesson" onclick="t(this)">Lesson 1: Basic Concepts<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 2: First Law<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 3: Second Law<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 4: Phase Equilibria<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 5: Chemical Potential<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+
+<a href="index.html">← Back</a></div>
+<script>function t(e){let v=e.querySelector(".video");v.style.display=v.style.display=="block"?"none":"block"}</script>
+</body></html>
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>CE 302</title>
+<style>body{font-family:Arial;background:#f0f2f5} .container{max-width:800px;margin:auto;padding:20px}
+.lesson{background:#fff;padding:15px;margin:10px 0;border-radius:8px;cursor:pointer}
+.video{display:none} iframe{width:100%;height:315px}</style></head>
+<body><div class="container">
+<h1>CE 302 – Heat Transfer</h1>
+<div class="lesson" onclick="t(this)">Lesson 1: Conduction<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 2: Convection<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 3: Radiation<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 4: Heat Exchangers<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 5: Transient Heat<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<a href="index.html">← Back</a></div>
+<script>function t(e){let v=e.querySelector(".video");v.style.display=v.style.display=="block"?"none":"block"}</script>
+</body></html>
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>CE 303</title>
+<style>body{font-family:Arial;background:#f0f2f5}.container{max-width:800px;margin:auto;padding:20px}
+.lesson{background:#fff;padding:15px;margin:10px 0;border-radius:8px;cursor:pointer}
+.video{display:none} iframe{width:100%;height:315px}</style></head>
+<body><div class="container">
+<h1>CE 303 – Mass Transfer</h1>
+<div class="lesson" onclick="t(this)">Lesson 1: Molecular Diffusion<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 2: Convective Mass Transfer<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 3: Interphase Transfer<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 4: Analogies<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 5: Applications<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<a href="index.html">← Back</a></div>
+<script>function t(e){let v=e.querySelector(".video");v.style.display=v.style.display=="block"?"none":"block"}</script>
+</body></html>
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>CE 304</title>
+<style>body{font-family:Arial;background:#f0f2f5}.container{max-width:800px;margin:auto;padding:20px}
+.lesson{background:#fff;padding:15px;margin:10px 0;border-radius:8px;cursor:pointer}
+.video{display:none} iframe{width:100%;height:315px}</style></head>
+<body><div class="container">
+<h1>CE 304 – Separation Processes</h1>
+<div class="lesson" onclick="t(this)">Lesson 1: Distillation<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 2: Absorption<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 3: Extraction<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 4: Adsorption<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 5: Membranes<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<a href="index.html">← Back</a></div>
+<script>function t(e){let v=e.querySelector(".video");v.style.display=v.style.display=="block"?"none":"block"}</script>
+</body></html>
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>CE 305</title>
+<style>body{font-family:Arial;background:#f0f2f5}.container{max-width:800px;margin:auto;padding:20px}
+.lesson{background:#fff;padding:15px;margin:10px 0;border-radius:8px;cursor:pointer}
+.video{display:none} iframe{width:100%;height:315px}</style></head>
+<body><div class="container">
+<h1>CE 305 – Kinetics & Reactor Design</h1>
+<div class="lesson" onclick="t(this)">Lesson 1: Reaction Rates<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 2: Rate Laws<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 3: Batch Reactors<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 4: CSTR & PFR<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 5: Reactor Design<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<a href="index.html">← Back</a></div>
+<script>function t(e){let v=e.querySelector(".video");v.style.display=v.style.display=="block"?"none":"block"}</script>
+</body></html>
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>CE 307</title>
+<style>body{font-family:Arial;background:#f0f2f5}.container{max-width:800px;margin:auto;padding:20px}
+.lesson{background:#fff;padding:15px;margin:10px 0;border-radius:8px;cursor:pointer}
+.video{display:none} iframe{width:100%;height:315px}</style></head>
+<body><div class="container">
+<h1>CE 307 – Physical Chemistry</h1>
+<div class="lesson" onclick="t(this)">Lesson 1: Thermodynamics<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 2: Kinetics<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 3: Quantum Basics<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 4: Electrochemistry<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 5: Surface Chemistry<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<a href="index.html">← Back</a></div>
+<script>function t(e){let v=e.querySelector(".video");v.style.display=v.style.display=="block"?"none":"block"}</script>
+</body></html>
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>CE 401</title>
+<style>body{font-family:Arial;background:#f0f2f5}.container{max-width:800px;margin:auto;padding:20px}
+.lesson{background:#fff;padding:15px;margin:10px 0;border-radius:8px;cursor:pointer}
+.video{display:none} iframe{width:100%;height:315px}</style></head>
+<body><div class="container">
+<h1>CE 401 – Process Dynamics & Control</h1>
+<div class="lesson" onclick="t(this)">Lesson 1: Dynamic Models<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 2: Control Systems<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 3: PID Control<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 4: Stability<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 5: Advanced Control<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<a href="index.html">← Back</a></div>
+<script>function t(e){let v=e.querySelector(".video");v.style.display=v.style.display=="block"?"none":"block"}</script>
+</body></html>
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>CE 402</title>
+<style>body{font-family:Arial;background:#f0f2f5}.container{max-width:800px;margin:auto;padding:20px}
+.lesson{background:#fff;padding:15px;margin:10px 0;border-radius:8px;cursor:pointer}
+.video{display:none} iframe{width:100%;height:315px}</style></head>
+<body><div class="container">
+<h1>CE 402 – Plant Design & Economics</h1>
+<div class="lesson" onclick="t(this)">Lesson 1: Process Design<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 2: Equipment Sizing<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 3: Cost Estimation<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 4: Economics<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<div class="lesson" onclick="t(this)">Lesson 5: Safety<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div></div>
+<a href="index.html">← Back</a></div>
+<script>function t(e){let v=e.querySelector(".video");v.style.display=v.style.display=="block"?"none":"block"}</script>
+</body></html>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>CE 404</title>
+<style>
+body{font-family:Arial;background:#f0f2f5}
+.container{max-width:800px;margin:auto;padding:20px}
+.lesson{background:#fff;padding:15px;margin:10px 0;border-radius:8px;cursor:pointer}
+.video{display:none}
+iframe{width:100%;height:315px}
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>CE 404 – Polymer Technology</h1>
+
+<div class="lesson" onclick="t(this)">Lesson 1: Polymer Basics
+<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div>
+</div>
+
+<div class="lesson" onclick="t(this)">Lesson 2: Polymerization Methods
+<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div>
+</div>
+
+<div class="lesson" onclick="t(this)">Lesson 3: Polymer Properties
+<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div>
+</div>
+
+<div class="lesson" onclick="t(this)">Lesson 4: Polymer Processing
+<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div>
+</div>
+
+<div class="lesson" onclick="t(this)">Lesson 5: Industrial Applications
+<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div>
+</div>
+
+<a href="index.html">← Back to Courses</a>
+</div>
+
+<script>
+function t(e){
+let v=e.querySelector(".video");
+v.style.display=v.style.display==="block"?"none":"block";
+}
+</script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>CE 405</title>
+<style>
+body{font-family:Arial;background:#f0f2f5}
+.container{max-width:800px;margin:auto;padding:20px}
+.lesson{background:#fff;padding:15px;margin:10px 0;border-radius:8px;cursor:pointer}
+.video{display:none}
+iframe{width:100%;height:315px}
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>CE 405 – Desalination</h1>
+
+<div class="lesson" onclick="t(this)">Lesson 1: Water Resources
+<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div>
+</div>
+
+<div class="lesson" onclick="t(this)">Lesson 2: Thermal Desalination
+<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div>
+</div>
+
+<div class="lesson" onclick="t(this)">Lesson 3: Membrane Desalination
+<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div>
+</div>
+
+<div class="lesson" onclick="t(this)">Lesson 4: Reverse Osmosis
+<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div>
+</div>
+
+<div class="lesson" onclick="t(this)">Lesson 5: Future Technologies
+<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div>
+</div>
+
+<a href="index.html">← Back to Courses</a>
+</div>
+
+<script>
+function t(e){
+let v=e.querySelector(".video");
+v.style.display=v.style.display==="block"?"none":"block";
+}
+</script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>CE 407</title>
+<style>
+body{font-family:Arial;background:#f0f2f5}
+.container{max-width:800px;margin:auto;padding:20px}
+.lesson{background:#fff;padding:15px;margin:10px 0;border-radius:8px;cursor:pointer}
+.video{display:none}
+iframe{width:100%;height:315px}
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>CE 407 – Process Pollution Control</h1>
+
+<div class="lesson" onclick="t(this)">Lesson 1: Environmental Regulations
+<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div>
+</div>
+
+<div class="lesson" onclick="t(this)">Lesson 2: Air Pollution Control
+<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div>
+</div>
+
+<div class="lesson" onclick="t(this)">Lesson 3: Water Pollution Control
+<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div>
+</div>
+
+<div class="lesson" onclick="t(this)">Lesson 4: Solid Waste Management
+<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div>
+</div>
+
+<div class="lesson" onclick="t(this)">Lesson 5: Sustainable Processes
+<div class="video"><iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"></iframe></div>
+</div>
+
+<a href="index.html">← Back to Courses</a>
+</div>
+
+<script>
+function t(e){
+let v=e.querySelector(".video");
+v.style.display=v.style.display==="block"?"none":"block";
+}
+</script>
+</body>
+</html>
